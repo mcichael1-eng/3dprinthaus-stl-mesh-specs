@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0.0",
+  "units": "millimeters",
+  "license": "MIT",
+  "reference_generators": "https://3dprinthaus.com",
+  "modular_systems": {
+    "gridfinity": {
+      "spec_name": "Gridfinity (Zack Freedman Open Spec)",
+      "unit_pitch_mm": 42,
+      "height_unit_mm": 7,
+      "bin_outer_xy_clearance_mm": 0.5,
+      "bin_nominal_1x1_xy_mm": 41.5,
+      "base_corner_radius_mm": 3.75,
+      "magnet_hole_diameter_mm": 6.2,
+      "magnet_hole_depth_mm": 2.4,
+      "m3_screw_hole_diameter_mm": 3,
+      "stacking_lip_height_mm": 4.4,
+      "live_generators": [
+        "https://3dprinthaus.com/gridfinity-bin-generator.html",
+        "https://3dprinthaus.com/gridfinity-baseplate-generator.html"
+      ]
+    },
+    "ikea_skadis": {
+      "spec_name": "IKEA Skadis Pegboard",
+      "horizontal_pitch_mm": 40,
+      "vertical_row_pitch_mm": 20,
+      "staggered_x_offset_mm": 20,
+      "slot_width_mm": 5,
+      "slot_height_mm": 15,
+      "board_thickness_mm": 5,
+      "hook_width_clearance_mm": 4.6,
+      "hook_depth_clearance_mm": 5.2,
+      "live_generators": [
+        "https://3dprinthaus.com/skadis-holder-generator.html",
+        "https://3dprinthaus.com/skadis-hook-generator.html",
+        "https://3dprinthaus.com/skadis-cup-generator.html",
+        "https://3dprinthaus.com/skadis-rack-generator.html"
+      ]
+    },
+    "multiboard": {
+      "spec_name": "Multiboard (Keep Making Open Spec)",
+      "multi_unit_pitch_mm": 25,
+      "octagonal_hole_across_flats_mm": 21.4,
+      "tile_thickness_mm": 6.4,
+      "small_peg_pitch_mm": 25,
+      "live_generators": [
+        "https://3dprinthaus.com/multiboard-tile-generator.html",
+        "https://3dprinthaus.com/multiboard-holder-generator.html",
+        "https://3dprinthaus.com/multiboard-hook-generator.html",
+        "https://3dprinthaus.com/multiboard-rack-generator.html"
+      ]
+    },
+    "honeycomb_storage_wall": {
+      "spec_name": "Honeycomb Storage Wall (RostaP HSW Open Spec)",
+      "hex_inner_across_flats_mm": 20,
+      "cell_pitch_mm": 23.6,
+      "staggered_pair_pitch_mm": 40.88,
+      "wall_thickness_mm": 8,
+      "insert_clearance_mm": 0.2,
+      "live_generators": [
+        "https://3dprinthaus.com/hsw-tile-generator.html",
+        "https://3dprinthaus.com/hsw-holder-generator.html",
+        "https://3dprinthaus.com/hsw-cup-generator.html",
+        "https://3dprinthaus.com/hsw-rack-generator.html"
+      ]
+    }
+  },
+  "fdm_clearances_0_4mm_nozzle": {
+    "press_fit_mm": 0.15,
+    "snug_sliding_fit_mm": 0.25,
+    "loose_drop_in_fit_mm": 0.4,
+    "snap_fit_cantilever_clearance_mm": 0.3,
+    "reference_study": "https://3dprinthaus.com/tolerance-clearance-benchmark-guide.html"
+  },
+  "printer_build_volumes_mm": {
+    "bambu_p1s_x1c_a1": {
+      "bedW": 256,
+      "bedD": 256,
+      "nozzle": 0.4
+    },
+    "bambu_a1_mini": {
+      "bedW": 180,
+      "bedD": 180,
+      "nozzle": 0.4
+    },
+    "prusa_mk4s": {
+      "bedW": 250,
+      "bedD": 210,
+      "nozzle": 0.4
+    },
+    "creality_ender3_v3": {
+      "bedW": 220,
+      "bedD": 220,
+      "nozzle": 0.4
+    },
+    "voron_300_k1_max": {
+      "bedW": 300,
+      "bedD": 300,
+      "nozzle": 0.4
+    }
+  },
+  "filament_densities_g_cm3": {
+    "PLA": {
+      "density": 1.24,
+      "typical_volumetric_cm3_hr": 28
+    },
+    "PETG": {
+      "density": 1.27,
+      "typical_volumetric_cm3_hr": 22
+    },
+    "ASA_ABS": {
+      "density": 1.07,
+      "typical_volumetric_cm3_hr": 20
+    }
+  }
+}
